@@ -1,0 +1,348 @@
+
+.laptop{
+  display: flex;
+  flex-direction: column;  /* Text + buttons vertically stacked */
+  align-items: center;     /* Sab horizontally center */
+  justify-content: flex-start;
+  width: 75%;
+  max-width: 100%;
+  margin: 100px auto;
+  padding: 50px 20px;
+  height: auto;
+  border-radius: 10px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-color: rgb(138, 144, 144);
+  background-image: linear-gradient(rgba(61,61,61,0.74), rgba(49,48,48,0.6)), url("img/laptop1.jpg");
+}
+.button-group{
+  display: flex;
+  gap: 20px;               /* Space between buttons */
+  justify-content: center; /* Center horizontally */
+  flex-wrap: wrap;         /* Mobile par automatically wrap ho jaye */
+  margin-top: 20px;
+}
+
+.lbtn, .lbtn1{
+  font-size: clamp(14px, 2.5vw, 16px);
+  padding: clamp(8px, 2vw, 12px) clamp(20px, 4vw, 25px);
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  color: white;
+  background-color: #d563ef;
+}
+
+.lbtn:hover, .lbtn1:hover{
+  background-color:#b84cd6;
+  color: white;
+}
+.lbtn{
+  display: inline-block;   /* <a> ko button jaisa banane ke liye */
+  text-decoration: none;  /* underline remove */
+  border-radius: 50px;
+  background-color: #d563ef;
+  color: white;
+  padding: 10px 25px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+}
+
+.lbtn:hover{
+  background-color:#b84cd6;
+  color: white;
+}
+
+/* Mobile tweaks */
+@media (max-width: 576px){
+  .button-group{
+    flex-direction: column;  /* Stack buttons on small screens */
+    gap: 15px;
+  }
+  .lbtn, .lbtn1{
+    width: 100%;             /* Mobile par buttons full width */
+    margin: 0 auto;         /* Center them */
+  }
+}
+
+
+
+.font2{font-size: 20px;padding-top: 150px;text-align: center;
+color:aliceblue;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;}
+.font1{font-size: 30px;text-align: center;color: white;font-family: 'Times New Roman', Times, serif;}
+.paragragh{color: white;text-align: center;}
+@media (max-width:576px){.font2{padding-top: 80px;font-size: 15px;} 
+.font1{font-size: 25px;text-align: center;padding-left: 0%;}.paragragh{font-size: 9px;}}
+.font1 {
+  display: block;
+  width: 100%;
+  font-size: clamp(22px, 5vw, 30px);
+  text-align: center;
+  color: white;
+}
+.about-section{
+  padding: 80px 20px;
+  background-color: #f5b2f8; /* light background */
+}
+
+.container{
+  max-width: 900px;
+  margin: 0 auto; /* center container */
+}
+
+.about-heading{
+  text-align: center;
+  font-size: clamp(28px, 5vw, 36px);
+  margin-bottom: 40px;
+  color: #060505;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.about-text{
+  font-size: clamp(16px, 2.5vw, 18px);
+  line-height: 1.6;
+  color: #2d292e;
+  margin-bottom: 25px;
+  text-align: justify;
+}
+
+/* Mobile tweaks */
+@media (max-width: 576px){
+  .about-heading{
+    font-size: 24px;
+    margin-bottom: 30px;
+  }
+
+  .about-text{
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+}
+.skills-section{
+  padding: 80px 20px;
+  background-color: #ffff; /* White background */
+}
+
+.container{
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.skills-heading{
+  text-align: center;
+  font-size: clamp(28px, 5vw, 36px);
+  color: #333;
+  margin-bottom: 30px;
+  font-family: 'Arial', sans-serif;
+}
+
+.skills-description{
+  text-align: center;
+  font-size: clamp(16px, 2.5vw, 18px);
+  color: #555;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+.skills-list{
+  list-style-type: none;  /* Remove default bullets */
+  padding: 0;
+}
+
+.skills-list li{
+  background-color: #f5b2f8;
+  margin: 10px 0;
+  padding: 15px 20px;
+  border-radius: 8px;
+  font-size: clamp(14px, 2.2vw, 16px);
+  color: #333;
+}
+
+/* Mobile tweaks */
+@media (max-width: 576px){
+  .skills-heading{
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+  
+  .skills-description{
+    font-size: 14px;
+    margin-bottom: 25px;
+  }
+  
+  .skills-list li{
+    font-size: 13px;
+    padding: 10px 15px;
+  }
+}
+.projects-section{
+  padding: 80px 20px;
+  margin: 10px 0;
+  background-color:white ;
+}
+
+.container{
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.projects-heading{
+  text-align: center;
+  font-size: clamp(28px, 5vw, 36px);
+  margin-bottom: 50px;
+  color: #333;
+}
+
+.projects-grid{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.project-card{
+  background-color: rgb(235, 229, 236);
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover{
+  transform: translateY(-8px);
+}
+
+.project-card h3{
+  font-size: 20px;
+  margin-bottom: 15px;
+  color: #d563ef; /* match portfolio theme */
+}
+
+.project-card p{
+  font-size: 15px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Tablet */
+@media (max-width: 992px){
+  .projects-grid{
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px){
+  .projects-grid{
+    grid-template-columns: 1fr;
+  }
+
+  .projects-heading{
+    font-size: 24px;
+    margin-bottom: 30px;
+  }
+
+  .project-card{
+    padding: 20px;
+  }
+
+  .project-card h3{
+    font-size: 18px;
+  }
+
+  .project-card p{
+    font-size: 14px;
+  }
+}
+/* Learning Journey */
+.journey-section{
+  padding: 80px 20px;
+  background-color: #ffffff;
+}
+
+.journey-heading{
+  text-align: center;
+  font-size: clamp(28px, 5vw, 36px);
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.journey-text{
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+  font-size: clamp(16px, 2.5vw, 18px);
+  line-height: 1.6;
+  color: #555;
+}
+
+/* Contact Section */
+.contact-section{
+  padding: 80px 20px;
+  background-color: #333;
+}
+
+.contact-heading{
+  text-align: center;
+  font-size: clamp(28px, 5vw, 36px);
+  margin-bottom: 20px;
+  color: #d1cece;
+}
+
+.contact-text{
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 40px;
+  font-size: clamp(16px, 2.5vw, 18px);
+  color: #ffffff;
+}
+
+.contact-form{
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea{
+  padding: 12px 15px;
+  font-size: 15px;
+  border-radius: 8px;
+  border: 1px solid #d1cece;
+  outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+  border-color: #d563ef;
+}
+
+.contact-form button{
+  padding: 12px;
+  border-radius: 50px;
+  border: none;
+  background-color: #d563ef;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.contact-form button:hover{
+  background-color: #b84cd6;
+}
+
+/* Mobile */
+@media (max-width: 576px){
+  .journey-heading,
+  .contact-heading{
+    font-size: 24px;
+  }
+
+  .journey-text,
+  .contact-text{
+    font-size: 14px;
+  }
+}
